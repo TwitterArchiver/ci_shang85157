@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2119698176643125502",
+    "created_at": "2026-11-09T11:07:19.000Z",
+    "display_text_range": [
+      27,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:07:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119748665006862483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1870251262048116736",
+          "start": 0,
+          "username": "Hjjrdihu"
+        },
+        {
+          "end": 26,
+          "id": "2108063596832026624",
+          "start": 10,
+          "username": "shihuainiao_145"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119748665006862483",
+    "in_reply_to_user_id": "1870251262048116736",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119698176643125502",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hjjrdihu @shihuainiao_145 抽抽抽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2119698176643125502",
+        "created_at": "2026-11-09T11:07:19.000Z",
+        "display_text_range": [
+          27,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:07:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119748665006862483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1870251262048116736",
+              "start": 0,
+              "username": "Hjjrdihu"
+            },
+            {
+              "end": 26,
+              "id": "2108063596832026624",
+              "start": 10,
+              "username": "shihuainiao_145"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119748665006862483",
+        "in_reply_to_user_id": "1870251262048116736",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119698176643125502",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hjjrdihu @shihuainiao_145 抽抽抽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1870251262048116736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2119698176643125502",
+        "created_at": "2026-11-09T07:46:42.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T08:46:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119698176643125502"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119698176643125502",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 690,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 38,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "继续抽奖吧！看能不能破300fo\n一等奖20g pr\n二等奖10g pr\n三等奖三个 5g pr\n11号开奖！大家踊跃参与啦！😋😋😋评论区抽取 关注 点赞 转发！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119748681356456193",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 858,
+          "like_count": 27283,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 10150
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-20T23:33:53.000Z",
+        "description": "大量普普哦\n一世：@tinlngle6\n三世：@3kb2i9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "tinlngle6"
+              },
+              {
+                "end": 30,
+                "start": 23,
+                "username": "3kb2i9"
+              }
+            ]
+          }
+        },
+        "id": "1870251262048116736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119699025104654347",
+        "name": "奇幻之旅（pr出售，塞奈普汀）",
+        "pinned_tweet_id": "2119698176643125502",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 264,
+          "like_count": 73,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 126
+        },
+        "url": "",
+        "username": "Hjjrdihu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T05:17:53.000Z",
+        "description": "神已倒下，869fo大号冻结@Lanan_2984\n微信群已复活，淡推",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "Lanan_2984"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/L5ae8F21DQ"
+              }
+            ]
+          }
+        },
+        "id": "2108063596832026624",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2119742266407555490",
+        "name": "蓝桉2.0（寻回互关",
+        "pinned_tweet_id": "2116922751705616493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108063596832026624/1793348710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116539572608000000/FHfA4DNK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 232,
+          "like_count": 515,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 265
+        },
+        "url": "https://t.co/L5ae8F21DQ",
+        "username": "shihuainiao_145",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

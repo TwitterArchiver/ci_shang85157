@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122236093685022720"
+      ],
+      "media_source_tweet_id": [
+        "2122236147669811544"
+      ]
+    },
+    "author_id": "1826281483675299840",
+    "conversation_id": "2122774229066395848",
+    "created_at": "2026-11-17T19:29:50.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:29:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122774229066395848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1888850319406419969",
+          "start": 3,
+          "username": "xrZqN7HxOr94581"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ENbCgP9ON9",
+          "end": 69,
+          "expanded_url": "https://x.com/xrZqN7HxOr94581/status/2122236147669811544/video/1",
+          "media_key": "13_2122236093685022720",
+          "start": 46,
+          "url": "https://t.co/ENbCgP9ON9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122774229066395848",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122236093685022720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 655
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122236147669811544",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xrZqN7HxOr94581: 本可以做一个坏男人 可我老实害羞 单纯专一害了我 https://t.co/ENbCgP9ON9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23458,
+        "height": 768,
+        "media_key": "13_2122236093685022720",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122236093685022720/img/qil5hLyDK7p4_ELZ.jpg",
+        "public_metrics": {
+          "view_count": 790776
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/320x340/yO95uAYB6l7kgnUi.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/480x512/nzMxxFhDSaZD9CuT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/720x768/nkUxwP5viYL-Dm-r.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/pl/DFQO8tkawR9fHL-Y.m3u8?v=745"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122236093685022720"
+          ],
+          "media_source_tweet_id": [
+            "2122236147669811544"
+          ]
+        },
+        "author_id": "1826281483675299840",
+        "conversation_id": "2122774229066395848",
+        "created_at": "2026-11-17T19:29:50.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:29:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122774229066395848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1888850319406419969",
+              "start": 3,
+              "username": "xrZqN7HxOr94581"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ENbCgP9ON9",
+              "end": 69,
+              "expanded_url": "https://x.com/xrZqN7HxOr94581/status/2122236147669811544/video/1",
+              "media_key": "13_2122236093685022720",
+              "start": 46,
+              "url": "https://t.co/ENbCgP9ON9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122774229066395848",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122236093685022720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 655
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122236147669811544",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xrZqN7HxOr94581: 本可以做一个坏男人 可我老实害羞 单纯专一害了我 https://t.co/ENbCgP9ON9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122236093685022720"
+          ]
+        },
+        "author_id": "1888850319406419969",
+        "conversation_id": "2122236147669811544",
+        "created_at": "2026-11-16T07:51:41.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:51:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122236147669811544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ENbCgP9ON9",
+              "end": 48,
+              "expanded_url": "https://x.com/xrZqN7HxOr94581/status/2122236147669811544/video/1",
+              "media_key": "13_2122236093685022720",
+              "start": 25,
+              "url": "https://t.co/ENbCgP9ON9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122236147669811544",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122236093685022720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3015,
+          "impression_count": 2092280,
+          "like_count": 4736,
+          "quote_count": 1617,
+          "reply_count": 2391,
+          "retweet_count": 655
+        },
+        "reply_settings": "everyone",
+        "text": "本可以做一个坏男人 可我老实害羞 单纯专一害了我 https://t.co/ENbCgP9ON9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122774229066395848",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 888,
+          "like_count": 27266,
+          "listed_count": 2,
+          "media_count": 324,
+          "tweet_count": 10221
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T07:19:56.000Z",
+        "description": "细水长流",
+        "id": "1888850319406419969",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122555413065589203",
+        "name": "5th",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888850319406419969/1773547464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103204769422823424/atb1Rubg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 163,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 228
+        },
+        "url": "",
+        "username": "xrZqN7HxOr94581",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

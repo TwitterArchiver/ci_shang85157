@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2126828457741181004",
+    "created_at": "2026-11-29T04:46:59.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T05:46:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126900710164095468"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1730046360760844288",
+          "start": 0,
+          "username": "dustADD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126900710164095468",
+    "in_reply_to_user_id": "1730046360760844288",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126832294933787032",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dustADD 好的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2126828457741181004",
+        "created_at": "2026-11-29T04:46:59.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:46:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126900710164095468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1730046360760844288",
+              "start": 0,
+              "username": "dustADD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126900710164095468",
+        "in_reply_to_user_id": "1730046360760844288",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126832294933787032",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dustADD 好的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1730046360760844288",
+        "conversation_id": "2126828457741181004",
+        "created_at": "2026-11-29T00:15:08.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T01:15:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126832294933787032"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1826281483675299840",
+              "start": 0,
+              "username": "ci_shang85157"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126832294933787032",
+        "in_reply_to_user_id": "1826281483675299840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126828457741181004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ci_shang85157 来认识一下，多了解彼此"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 36,
+                "username": "YuganQwQ"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126900710164095468",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 950,
+          "like_count": 27449,
+          "listed_count": 2,
+          "media_count": 329,
+          "tweet_count": 10399
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-30T02:09:49.000Z",
+        "description": "Building tools and learning products\nTech / Products / Interesting new things",
+        "id": "1730046360760844288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126890325759377625",
+        "name": "dust",
+        "pinned_tweet_id": "2113860411556585653",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910211479690780672/jv3l_Zol_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4736,
+          "following_count": 2431,
+          "like_count": 540,
+          "listed_count": 4,
+          "media_count": 207,
+          "tweet_count": 11488
+        },
+        "url": "",
+        "username": "dustADD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

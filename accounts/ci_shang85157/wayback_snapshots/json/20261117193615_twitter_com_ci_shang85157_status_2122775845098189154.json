@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2122701668068548893",
+    "created_at": "2026-11-17T19:36:15.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:36:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122775845098189154"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089362780633931776",
+          "start": 0,
+          "username": "chooselifehnvj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122775845098189154",
+    "in_reply_to_user_id": "2089362780633931776",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122701668068548893",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chooselifehnvj 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122701634832900096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVZ4-xbIAASicQ.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2261,
+        "media_key": "3_2122701660023869441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVZ6cna0AEn_OP.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2122701668068548893",
+        "created_at": "2026-11-17T19:36:15.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122775845098189154"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089362780633931776",
+              "start": 0,
+              "username": "chooselifehnvj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122775845098189154",
+        "in_reply_to_user_id": "2089362780633931776",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122701668068548893",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chooselifehnvj 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122701634832900096",
+            "3_2122701660023869441"
+          ]
+        },
+        "author_id": "2089362780633931776",
+        "conversation_id": "2122701668068548893",
+        "created_at": "2026-11-17T14:41:30.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:41:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122701668068548893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PzZmcCb3uW",
+              "end": 59,
+              "expanded_url": "https://x.com/chooselifehnvj/status/2122701668068548893/photo/1",
+              "media_key": "3_2122701634832900096",
+              "start": 36,
+              "url": "https://t.co/PzZmcCb3uW"
+            },
+            {
+              "display_url": "pic.x.com/PzZmcCb3uW",
+              "end": 59,
+              "expanded_url": "https://x.com/chooselifehnvj/status/2122701668068548893/photo/2",
+              "media_key": "3_2122701660023869441",
+              "start": 36,
+              "url": "https://t.co/PzZmcCb3uW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122701668068548893",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122701634832900096"
+          },
+          {
+            "media_key": "3_2122701660023869441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1916,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人需要达利雷生2/t便宜出了不吃这个了u费自理（没有盒子送人了🤒 https://t.co/PzZmcCb3uW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122775850429133153",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 890,
+          "like_count": 27269,
+          "listed_count": 2,
+          "media_count": 324,
+          "tweet_count": 10233
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "💊都回 友所有人\n声明：本人不滥用任何物质 所有都是经医师开具处方严格按照医师指导服用 请不要问我感觉/渠道 统一回复我不知道我不清楚 因为我是按照处方服用 本人严格尊守国家法律法规 无不良影响",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122728386477064657",
+        "name": "桥克力",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 445,
+          "following_count": 485,
+          "like_count": 2931,
+          "listed_count": 2,
+          "media_count": 151,
+          "tweet_count": 1985
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

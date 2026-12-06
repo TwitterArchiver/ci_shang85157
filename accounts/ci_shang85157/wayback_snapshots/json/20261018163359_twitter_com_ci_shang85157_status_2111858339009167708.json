@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2111453773704912963",
+    "created_at": "2026-10-18T16:33:59.000Z",
+    "display_text_range": [
+      24,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:33:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111858339009167708"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "798785588048470017",
+          "start": 0,
+          "username": "nancy_c813"
+        },
+        {
+          "end": 23,
+          "id": "2069799627533291520",
+          "start": 12,
+          "username": "cigrhabana"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111858339009167708",
+    "in_reply_to_user_id": "798785588048470017",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111453773704912963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nancy_c813 @cigrhabana 抽抽抽！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2111453767329796096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1kA7FaUAAuutm.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2111453773704912963",
+        "created_at": "2026-10-18T16:33:59.000Z",
+        "display_text_range": [
+          24,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:33:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111858339009167708"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "798785588048470017",
+              "start": 0,
+              "username": "nancy_c813"
+            },
+            {
+              "end": 23,
+              "id": "2069799627533291520",
+              "start": 12,
+              "username": "cigrhabana"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111858339009167708",
+        "in_reply_to_user_id": "798785588048470017",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111453773704912963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nancy_c813 @cigrhabana 抽抽抽！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111453767329796096"
+          ]
+        },
+        "author_id": "798785588048470017",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111453773704912963",
+        "created_at": "2026-10-17T13:46:23.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:46:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111453773704912963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 123,
+              "id": "2069799627533291520",
+              "start": 112,
+              "username": "cigrhabana"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xc6DjdOSH2",
+              "end": 165,
+              "expanded_url": "https://x.com/nancy_c813/status/2111453773704912963/photo/1",
+              "media_key": "3_2111453767329796096",
+              "start": 142,
+              "url": "https://t.co/xc6DjdOSH2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111453773704912963",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111453767329796096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 123,
+                "id": "2069799627533291520",
+                "start": 112,
+                "username": "cigrhabana"
+              }
+            ]
+          },
+          "text": "听说大佬们都要懂雪茄？？我看电视上都这么演的\n来送5盒高希霸雪茄给大家🥰\n\n每盒里面有一支雪茄、打火机、剪刀 \n价值 150u ，包邮到家。老板在香港有个雪茄会所，会从香港直发。（限内地朋友参加）\n\n任务非常简单\n 1、关注@cigrhabana、评论本篇\n 2、抽5个人，每人1盒 \n 3、48小时内开奖，并私信要收件地址"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 18544,
+          "like_count": 227,
+          "quote_count": 2,
+          "reply_count": 384,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "听说大佬们都要懂雪茄？？我看电视上都这么演的\n来送5盒高希霸雪茄给大家🥰\n\n每盒里面有一支雪茄、打火机、剪刀 \n价值 150u ，包邮到家。老板在香港有个雪茄会所，会从香港直发。（限内地朋友参加）\n\n任务非常简单\n 1、关注@cigrhabana、评论本篇\n 2、抽5个人，每人1盒 https://t.co/xc6DjdOSH2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111858339009167708",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1257,
+          "following_count": 796,
+          "like_count": 26743,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 9851
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-11-16T07:11:39.000Z",
+        "description": "空投撸毛｜AI｜MeMe｜不拉人头｜Bitget UEX全景式交易 https://t.co/FR717Aq8Pc ｜Youtube频道： #遇见Nancy ｜#fomo：nancy_c813\n#所有推文皆不是投资建议",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 78,
+                "start": 70,
+                "tag": "遇见Nancy"
+              },
+              {
+                "end": 85,
+                "start": 80,
+                "tag": "fomo"
+              },
+              {
+                "end": 109,
+                "start": 97,
+                "tag": "所有推文皆不是投资建议"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "reurl.cc/ORlAxr",
+                "end": 57,
+                "expanded_url": "https://reurl.cc/ORlAxr",
+                "start": 34,
+                "url": "https://t.co/FR717Aq8Pc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/nancy.c813",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/nancy.c813",
+                "start": 0,
+                "url": "https://t.co/B2uiQgHZJX"
+              }
+            ]
+          }
+        },
+        "id": "798785588048470017",
+        "is_identity_verified": true,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2111852849068232876",
+        "name": "Nancy",
+        "pinned_tweet_id": "2104892285448319272",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/798785588048470017/1789375052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103149374289465344/WJkpjLPg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103362,
+          "following_count": 5808,
+          "like_count": 129226,
+          "listed_count": 529,
+          "media_count": 5228,
+          "tweet_count": 40677
+        },
+        "url": "https://t.co/B2uiQgHZJX",
+        "username": "nancy_c813",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-24T15:09:22.000Z",
+        "description": "A meme built around Cuban cigar RWA.\nBacked by @HimalayaCigars\nJoin for Cohiba giveaways: https://t.co/h19eSHinvA\nCA: 3P6WB3hifQ9Z38Ja5qNuaETkgstJUWmP6vf58aYupump",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 47,
+                "username": "HimalayaCigars"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/cigrhabanajoin",
+                "end": 113,
+                "expanded_url": "http://t.me/cigrhabanajoin",
+                "start": 90,
+                "url": "https://t.co/h19eSHinvA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cigr.world",
+                "end": 23,
+                "expanded_url": "https://cigr.world/",
+                "start": 0,
+                "url": "https://t.co/6qx6uj84Fo"
+              }
+            ]
+          }
+        },
+        "id": "2069799627533291520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111850039593091081",
+        "name": "CIGR",
+        "pinned_tweet_id": "2111496130827784624",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069799627533291520/1782378501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070071583838961664/hRGQ6uqJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28264,
+          "following_count": 72,
+          "like_count": 85,
+          "listed_count": 1,
+          "media_count": 153,
+          "tweet_count": 290
+        },
+        "url": "https://t.co/6qx6uj84Fo",
+        "username": "cigrhabana",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

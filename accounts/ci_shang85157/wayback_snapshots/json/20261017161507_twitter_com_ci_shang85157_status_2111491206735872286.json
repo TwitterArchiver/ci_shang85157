@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2111446276470640982",
+    "created_at": "2026-10-17T16:15:07.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:15:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111491206735872286"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1778749383808634880",
+          "start": 0,
+          "username": "YDMY514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111491206735872286",
+    "in_reply_to_user_id": "1778749383808634880",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111458353272791056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YDMY514 我哭。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2111446276470640982",
+        "created_at": "2026-10-17T16:15:07.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:15:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111491206735872286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1778749383808634880",
+              "start": 0,
+              "username": "YDMY514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111491206735872286",
+        "in_reply_to_user_id": "1778749383808634880",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111458353272791056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YDMY514 我哭。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1778749383808634880",
+        "conversation_id": "2111446276470640982",
+        "created_at": "2026-10-17T14:04:35.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:04:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111458353272791056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1826281483675299840",
+              "start": 0,
+              "username": "ci_shang85157"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111458353272791056",
+        "in_reply_to_user_id": "1826281483675299840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111446276470640982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ci_shang85157 希望你永远不会需要擦干你的泪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111491206735872286",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 831,
+          "like_count": 26654,
+          "listed_count": 2,
+          "media_count": 322,
+          "tweet_count": 9811
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-12T11:38:02.000Z",
+        "description": "当抗争将歇，待前路已尽。\n唯有坚不可摧的本真，方能在身后永世长存。\n（欢迎找我提问或者聊天呀）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ydmy5141",
+                "end": 23,
+                "expanded_url": "http://ngl.link/ydmy5141",
+                "start": 0,
+                "url": "https://t.co/Lurmzxhe9b"
+              }
+            ]
+          }
+        },
+        "id": "1778749383808634880",
+        "is_identity_verified": false,
+        "location": "呼唤爱的谢幕",
+        "most_recent_tweet_id": "2111490650223022237",
+        "name": "焚星灰",
+        "pinned_tweet_id": "2054167028622102794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1778749383808634880/1752813081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946239361424506880/6ya-fyVB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 192,
+          "like_count": 3568,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 828
+        },
+        "url": "https://t.co/Lurmzxhe9b",
+        "username": "YDMY514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

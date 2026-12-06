@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2119506238107177089",
+    "created_at": "2026-11-09T11:07:57.000Z",
+    "display_text_range": [
+      24,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:07:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119748822716883045"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1430117480865746952",
+          "start": 0,
+          "username": "HuytrewqKPS"
+        },
+        {
+          "end": 23,
+          "id": "2080738234670403584",
+          "start": 13,
+          "username": "wahh5013c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119748822716883045",
+    "in_reply_to_user_id": "1430117480865746952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119506238107177089",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HuytrewqKPS @wahh5013c 抽抽抽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2119506238107177089",
+        "created_at": "2026-11-09T11:07:57.000Z",
+        "display_text_range": [
+          24,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:07:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119748822716883045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1430117480865746952",
+              "start": 0,
+              "username": "HuytrewqKPS"
+            },
+            {
+              "end": 23,
+              "id": "2080738234670403584",
+              "start": 13,
+              "username": "wahh5013c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119748822716883045",
+        "in_reply_to_user_id": "1430117480865746952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119506238107177089",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HuytrewqKPS @wahh5013c 抽抽抽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1430117480865746952",
+        "conversation_id": "2119506238107177089",
+        "created_at": "2026-11-08T19:04:00.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T20:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119506238107177089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119506238107177089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 750,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 37,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "250fo福利抽奖 需要关注转发评论点赞\n第一名 10USDT + 10g PR/110mg Iso\n第二名 5USDT/10g PR/110mg iso（2名）\n第三名 8g PR/100mg iso（2名）\n2026/11/15 开奖\n以上邮费均10￥ 需自付"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119748822716883045",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 859,
+          "like_count": 27286,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 10153
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-24T10:39:20.000Z",
+        "description": "普通的od蛆od着普通的普瑞巴林\n请直接使用telegram联系，x私信回复可能较慢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KW_SB_ANGEL",
+                "end": 23,
+                "expanded_url": "https://t.me/KW_SB_ANGEL",
+                "start": 0,
+                "url": "https://t.co/7atVnLIwwr"
+              }
+            ]
+          }
+        },
+        "id": "1430117480865746952",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2119506238107177089",
+        "name": "huytrewq_kps",
+        "pinned_tweet_id": "2109935974994399692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1430117480865746952/1784637022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1430118149144256514/mhYnEPWN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 190,
+          "like_count": 38,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 101
+        },
+        "url": "https://t.co/7atVnLIwwr",
+        "username": "HuytrewqKPS",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-24T19:38:20.000Z",
+        "description": "",
+        "id": "2080738234670403584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119734802442342868",
+        "name": "INn",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097523766066913280/0YurqlN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 180,
+          "like_count": 411,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 472
+        },
+        "url": "",
+        "username": "wahh5013c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

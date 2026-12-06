@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2123441587334344720",
+    "created_at": "2026-11-20T22:10:47.000Z",
+    "display_text_range": [
+      26,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T23:10:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123901899225395562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114618678717415424",
+          "start": 0,
+          "username": "ayanamiloveea"
+        },
+        {
+          "end": 25,
+          "id": "1902267575553388544",
+          "start": 15,
+          "username": "PekoraRin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123901899225395562",
+    "in_reply_to_user_id": "2114618678717415424",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123441587334344720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ayanamiloveea @PekoraRin 抽抽抽"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123441573379919872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EqbUAAIy90.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1554,
+        "media_key": "3_2123441573375733760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbcAACeEw.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1918,
+        "media_key": "3_2123441573329567744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EebAAARwlb.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123441573375737856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbgAASyaQ.jpg",
+        "width": 1542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-20T22:10:47.000Z",
+        "display_text_range": [
+          26,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T23:10:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123901899225395562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114618678717415424",
+              "start": 0,
+              "username": "ayanamiloveea"
+            },
+            {
+              "end": 25,
+              "id": "1902267575553388544",
+              "start": 15,
+              "username": "PekoraRin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123901899225395562",
+        "in_reply_to_user_id": "2114618678717415424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123441587334344720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayanamiloveea @PekoraRin 抽抽抽"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441573379919872",
+            "3_2123441573375733760",
+            "3_2123441573329567744",
+            "3_2123441573375737856"
+          ]
+        },
+        "author_id": "2114618678717415424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-19T15:41:40.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123441587334344720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/1",
+              "media_key": "3_2123441573379919872",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/2",
+              "media_key": "3_2123441573375733760",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/3",
+              "media_key": "3_2123441573329567744",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/4",
+              "media_key": "3_2123441573375737856",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123441587334344720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441573379919872"
+          },
+          {
+            "media_key": "3_2123441573375733760"
+          },
+          {
+            "media_key": "3_2123441573329567744"
+          },
+          {
+            "media_key": "3_2123441573375737856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1894,
+          "like_count": 60,
+          "quote_count": 0,
+          "reply_count": 44,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRjcdv0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123901907534295139",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 891,
+          "like_count": 27312,
+          "listed_count": 2,
+          "media_count": 324,
+          "tweet_count": 10266
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:23:31.000Z",
+        "description": "别再封我了…od/cosplay/jiraikei 随缘更新 互动多",
+        "id": "2114618678717415424",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2123812330815566012",
+        "name": "Electric Ringo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114618678717415424/1793633468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114619061711900672/wyg8JWsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 68,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "ayanamiloveea",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T07:55:21.000Z",
+        "description": "The last piece of personality.",
+        "id": "1902267575553388544",
+        "is_identity_verified": false,
+        "location": "Meguro-ku, Tokyo",
+        "most_recent_tweet_id": "2123834299908809024",
+        "name": "Pekora Rin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902267638891606016/w5wllIyC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 469,
+          "like_count": 146,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "PekoraRin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

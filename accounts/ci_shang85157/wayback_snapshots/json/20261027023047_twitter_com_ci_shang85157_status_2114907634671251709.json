@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2114661342024200596",
+    "created_at": "2026-10-27T02:30:47.000Z",
+    "display_text_range": [
+      39,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T03:30:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114907634671251709"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1692013623319969792",
+          "start": 0,
+          "username": "Minakami_Konata"
+        },
+        {
+          "end": 32,
+          "id": "1794131217463615488",
+          "start": 17,
+          "username": "kana_satsushou"
+        },
+        {
+          "end": 38,
+          "id": "1720665183188922368",
+          "start": 33,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114907634671251709",
+    "in_reply_to_user_id": "1692013623319969792",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114899291387122016",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minakami_Konata @kana_satsushou @grok 我咋办。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114899267081195520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmhrZ4b0AAepKR.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2114661342024200596",
+        "created_at": "2026-10-27T02:30:47.000Z",
+        "display_text_range": [
+          39,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T03:30:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114907634671251709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1692013623319969792",
+              "start": 0,
+              "username": "Minakami_Konata"
+            },
+            {
+              "end": 32,
+              "id": "1794131217463615488",
+              "start": 17,
+              "username": "kana_satsushou"
+            },
+            {
+              "end": 38,
+              "id": "1720665183188922368",
+              "start": 33,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114907634671251709",
+        "in_reply_to_user_id": "1692013623319969792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114899291387122016",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minakami_Konata @kana_satsushou @grok 我咋办。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114899267081195520"
+          ]
+        },
+        "author_id": "1692013623319969792",
+        "conversation_id": "2114661342024200596",
+        "created_at": "2026-10-27T01:57:38.000Z",
+        "display_text_range": [
+          37,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T02:57:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114899291387122016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1794131217463615488",
+              "start": 0,
+              "username": "kana_satsushou"
+            },
+            {
+              "end": 30,
+              "id": "1826281483675299840",
+              "start": 16,
+              "username": "ci_shang85157"
+            },
+            {
+              "end": 36,
+              "id": "1720665183188922368",
+              "start": 31,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xcBjXUDQcG",
+              "end": 67,
+              "expanded_url": "https://x.com/Minakami_Konata/status/2114899291387122016/photo/1",
+              "media_key": "3_2114899267081195520",
+              "start": 44,
+              "url": "https://t.co/xcBjXUDQcG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114899291387122016",
+        "in_reply_to_user_id": "1794131217463615488",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114899267081195520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114681821153943971",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kana_satsushou @ci_shang85157 @grok 恭喜你中奖了 https://t.co/xcBjXUDQcG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114907634671251709",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1296,
+          "following_count": 827,
+          "like_count": 27022,
+          "listed_count": 2,
+          "media_count": 325,
+          "tweet_count": 9999
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T03:21:22.000Z",
+        "description": "“\nI think, therefore I am.Myname is 山田緑.\n”\n蓝勾💙永久互fo欢迎关注！！！\nweb账号@Luckystarmerch\n频道Bot @LuckyChannelQQ\nGif账号 @luckystargif\n侵权请联系删除📮\n原作者署名与授权情况会尽可能保留✨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 64,
+                "username": "Luckystarmerch"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "LuckyChannelQQ"
+              },
+              {
+                "end": 121,
+                "start": 108,
+                "username": "luckystargif"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Luckystarmerch.com",
+                "end": 23,
+                "expanded_url": "http://Luckystarmerch.com",
+                "start": 0,
+                "url": "https://t.co/zsynoaXoyZ"
+              }
+            ]
+          }
+        },
+        "id": "1692013623319969792",
+        "is_identity_verified": false,
+        "location": "fennec.empiric-9u@icloud.com",
+        "most_recent_tweet_id": "2114902955052953828",
+        "name": "Lucky✨Everyday 🌟Down 💫The 🍀Sky 🌠Star🌌",
+        "pinned_tweet_id": "2110993490259894588",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692013623319969792/1792943525",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114384455553134592/V8Y3qXLK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 642,
+          "like_count": 30614,
+          "listed_count": 5,
+          "media_count": 671,
+          "tweet_count": 8262
+        },
+        "url": "https://t.co/zsynoaXoyZ",
+        "username": "Minakami_Konata",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-24T22:20:05.000Z",
+        "description": "现实生活败北组",
+        "id": "1794131217463615488",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2114906315558654196",
+        "name": "加奈酱",
+        "pinned_tweet_id": "2107016894880665617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794131217463615488/1780633019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103335386806423552/PBbVdL3q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3574,
+          "following_count": 5018,
+          "like_count": 1819,
+          "listed_count": 10,
+          "media_count": 481,
+          "tweet_count": 6992
+        },
+        "url": "",
+        "username": "kana_satsushou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114907650886426954",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9234051,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7947,
+          "media_count": 4038317,
+          "tweet_count": 143956220
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2115415002366824954",
+    "created_at": "2026-11-02T15:49:25.000Z",
+    "display_text_range": [
+      23,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:49:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117282942141768057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        },
+        {
+          "end": 22,
+          "id": "2090749040585846784",
+          "start": 13,
+          "username": "dd_zc_zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117282942141768057",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115415002366824954",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 @dd_zc_zz 抽抽抽"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1077,
+        "media_key": "3_2115414861186547712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2m7mbQAAyIGW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1223,
+        "media_key": "3_2115414871349342208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2nhdbMAA5fvW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2115414902580133888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt2pVzbQAAQ1E0.jpg",
+        "width": 1080
+      },
+      {
+        "duration_ms": 69199,
+        "height": 720,
+        "media_key": "13_2115414955793305601",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115414955793305601/img/8VW-xh1ZTaItOyCD.jpg",
+        "public_metrics": {
+          "view_count": 632
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/480x270/EbUwcuPj1QYvDGBA.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/640x360/H68dkQBrz3FWLP2m.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/vid/avc1/1280x720/753KedO8mKn0SWSJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115414955793305601/pl/pMeVm_wR7pv5K39K.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2115415002366824954",
+        "created_at": "2026-11-02T15:49:25.000Z",
+        "display_text_range": [
+          23,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:49:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117282942141768057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            },
+            {
+              "end": 22,
+              "id": "2090749040585846784",
+              "start": 13,
+              "username": "dd_zc_zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117282942141768057",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115415002366824954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 @dd_zc_zz 抽抽抽"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115414861186547712",
+            "3_2115414871349342208",
+            "3_2115414902580133888",
+            "13_2115414955793305601"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "conversation_id": "2115415002366824954",
+        "created_at": "2026-10-28T12:06:53.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115415002366824954"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414861186547712",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414871349342208",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "3_2115414902580133888",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            },
+            {
+              "display_url": "pic.x.com/RxP7LFPzss",
+              "end": 181,
+              "expanded_url": "https://x.com/hujisheng05/status/2115415002366824954/video/1",
+              "media_key": "13_2115414955793305601",
+              "start": 158,
+              "url": "https://t.co/RxP7LFPzss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115415002366824954",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115414861186547712"
+          },
+          {
+            "media_key": "3_2115414871349342208"
+          },
+          {
+            "media_key": "3_2115414902580133888"
+          },
+          {
+            "media_key": "13_2115414955793305601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6352,
+          "like_count": 179,
+          "quote_count": 1,
+          "reply_count": 101,
+          "retweet_count": 129
+        },
+        "reply_settings": "everyone",
+        "text": "大家好我是菜菜，我的800fo大号应该是申诉不回来了，所以我来寻回互关Σ_(꒪ཀ꒪」∠) Ⳋ\n这条转发➕关注➕评论，\n抽一个52r🧧两个8.88🧧【11.5开奖】\np2是我的脸p3是我的一些史画，p4是本人（无不良引导，遵医嘱用药）\n然后就是某些别吃别盯着我举报了行吗，举报的全+包庇\np1是之前的帖子开奖情况🙏🏻 https://t.co/RxP7LFPzss"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117282942141768057",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1345,
+          "following_count": 862,
+          "like_count": 27300,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 10130
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2117260897211371641",
+        "name": "菜菜警官（夺舍版）",
+        "pinned_tweet_id": "2115415002366824954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1791469474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 316,
+          "like_count": 1281,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 339
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T10:38:06.000Z",
+        "description": "前世：@_zz_h_dd_\n08 生理女",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "_zz_h_dd_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzhdd",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzhdd",
+                "start": 0,
+                "url": "https://t.co/AZ2nginyRz"
+              }
+            ]
+          }
+        },
+        "id": "2090749040585846784",
+        "is_identity_verified": false,
+        "location": "心中",
+        "most_recent_tweet_id": "2117274834812207300",
+        "name": "スーユウ",
+        "pinned_tweet_id": "2101598305642004954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090749040585846784/1789379227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 148,
+          "like_count": 330,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 103
+        },
+        "url": "https://t.co/AZ2nginyRz",
+        "username": "dd_zc_zz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

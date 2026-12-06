@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2125417040035066077",
+    "created_at": "2026-11-25T14:37:29.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:37:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125599759423680980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1688700942726615040",
+          "start": 0,
+          "username": "1hateumdff"
+        },
+        {
+          "end": 28,
+          "id": "1538535836148715520",
+          "start": 12,
+          "username": "jinghua77765851"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125599759423680980",
+    "in_reply_to_user_id": "1688700942726615040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125417040035066077",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1hateumdff @jinghua77765851 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125417023211802624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7_hYwbkAAtMGf.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125417023224299520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7_hYzaQAA-Xt1.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2125417040035066077",
+        "created_at": "2026-11-25T14:37:29.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:37:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125599759423680980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1688700942726615040",
+              "start": 0,
+              "username": "1hateumdff"
+            },
+            {
+              "end": 28,
+              "id": "1538535836148715520",
+              "start": 12,
+              "username": "jinghua77765851"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125599759423680980",
+        "in_reply_to_user_id": "1688700942726615040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125417040035066077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1hateumdff @jinghua77765851 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125417023211802624",
+            "3_2125417023224299520"
+          ]
+        },
+        "author_id": "1688700942726615040",
+        "conversation_id": "2125417040035066077",
+        "created_at": "2026-11-25T02:31:25.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:31:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125417040035066077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NvVMmny2H2",
+              "end": 150,
+              "expanded_url": "https://x.com/1hateumdff/status/2125417040035066077/photo/1",
+              "media_key": "3_2125417023211802624",
+              "start": 127,
+              "url": "https://t.co/NvVMmny2H2"
+            },
+            {
+              "display_url": "pic.x.com/NvVMmny2H2",
+              "end": 150,
+              "expanded_url": "https://x.com/1hateumdff/status/2125417040035066077/photo/2",
+              "media_key": "3_2125417023224299520",
+              "start": 127,
+              "url": "https://t.co/NvVMmny2H2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125417040035066077",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125417023211802624"
+          },
+          {
+            "media_key": "3_2125417023224299520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2385,
+          "like_count": 144,
+          "quote_count": 0,
+          "reply_count": 87,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "同类互转互fo(T ^ T)希望有更多oder和我一起玩！！50z开奖真的会抽哦🥹\n一等奖：一盒pr（52cny）\n二等奖：一盒玉米（25cny）\n三等奖：小红包（13.14cny）（8.88cny）（5.2cny）\n微卡成分 快来和我一起玩好不好TT https://t.co/NvVMmny2H2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125599759423680980",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1370,
+          "following_count": 939,
+          "like_count": 27415,
+          "listed_count": 2,
+          "media_count": 324,
+          "tweet_count": 10357
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-07T23:57:49.000Z",
+        "description": "前世@1hateumdf 互fo微卡成分不爱回消息(;´༎ຶД༎ຶ`) INFJ｜oder｜重抑重焦｜#jiraitwt\n喜欢可爱的宝宝和我做好朋友🥺",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 60,
+                "start": 51,
+                "tag": "jiraitwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "1hateumdf"
+              }
+            ]
+          }
+        },
+        "id": "1688700942726615040",
+        "is_identity_verified": false,
+        "location": "*天堂*",
+        "most_recent_tweet_id": "2125579385009013227",
+        "name": "雨ちゃん",
+        "pinned_tweet_id": "2125417040035066077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688700942726615040/1795361092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124524463714906112/LAIWLPS-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 456,
+          "following_count": 213,
+          "like_count": 300,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "1hateumdff",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T14:55:11.000Z",
+        "description": "20↑‖oder‖精神不安定🔪🩸💊\n防风铃🌸🫖，🫖右全肯定\n互粉查成分回 喜歡聰明人‖",
+        "id": "1538535836148715520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125598508401246554",
+        "name": "少女子宫內見學",
+        "pinned_tweet_id": "2125592511083434094",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538535836148715520/1795485535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 370,
+          "following_count": 306,
+          "like_count": 228,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 267
+        },
+        "url": "",
+        "username": "jinghua77765851",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

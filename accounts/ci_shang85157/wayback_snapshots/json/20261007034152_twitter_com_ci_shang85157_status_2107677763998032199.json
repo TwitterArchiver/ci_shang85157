@@ -1,0 +1,446 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2107138345323434064",
+    "created_at": "2026-10-07T03:41:52.000Z",
+    "display_text_range": [
+      43,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T04:41:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107677763998032199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1773604412713492480",
+          "start": 0,
+          "username": "lili63750126198"
+        },
+        {
+          "end": 30,
+          "id": "1503583239130456065",
+          "start": 17,
+          "username": "qipaoshuijun"
+        },
+        {
+          "end": 42,
+          "id": "2064489800044892160",
+          "start": 31,
+          "username": "pupxiiiovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107677763998032199",
+    "in_reply_to_user_id": "1773604412713492480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107138345323434064",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lili63750126198 @qipaoshuijun @pupxiiiovo 我的推特竟然可以刷到这些了！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 764260,
+        "height": 1080,
+        "media_key": "13_2107137773224493056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107137773224493056/img/L44lZR9TuTdOyPRw.jpg",
+        "public_metrics": {
+          "view_count": 76031
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107137773224493056/vid/avc1/1920x1080/C7fm3EpTNABGvsFN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107137773224493056/pl/gJu8QS-jzesy7Mgm.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107137773224493056/vid/avc1/1280x720/LEY2T10k_tugZtg1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107137773224493056/vid/avc1/640x360/k_MQBEqTfxxMSV5L.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107137773224493056/vid/avc1/480x270/QwAXJWw-F0ijnd6f.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2107138345323434064",
+        "created_at": "2026-10-07T03:41:52.000Z",
+        "display_text_range": [
+          43,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T04:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107677763998032199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1773604412713492480",
+              "start": 0,
+              "username": "lili63750126198"
+            },
+            {
+              "end": 30,
+              "id": "1503583239130456065",
+              "start": 17,
+              "username": "qipaoshuijun"
+            },
+            {
+              "end": 42,
+              "id": "2064489800044892160",
+              "start": 31,
+              "username": "pupxiiiovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107677763998032199",
+        "in_reply_to_user_id": "1773604412713492480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107138345323434064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lili63750126198 @qipaoshuijun @pupxiiiovo 我的推特竟然可以刷到这些了！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107137773224493056"
+          ]
+        },
+        "author_id": "1773604412713492480",
+        "conversation_id": "2107138345323434064",
+        "created_at": "2026-10-05T15:58:24.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:58:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107138345323434064"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "女喘"
+            },
+            {
+              "end": 80,
+              "start": 77,
+              "tag": "女s"
+            },
+            {
+              "end": 84,
+              "start": 81,
+              "tag": "调教"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "羞辱"
+            },
+            {
+              "end": 92,
+              "start": 89,
+              "tag": "粗口"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "3p"
+            },
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "足控"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 71,
+              "id": "1503583239130456065",
+              "start": 58,
+              "username": "qipaoshuijun"
+            },
+            {
+              "end": 120,
+              "id": "2064489800044892160",
+              "start": 109,
+              "username": "pupxiiiovo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Au9MEGoMTu",
+              "end": 178,
+              "expanded_url": "https://x.com/lili63750126198/status/2107138345323434064/video/1",
+              "media_key": "13_2107137773224493056",
+              "start": 155,
+              "url": "https://t.co/Au9MEGoMTu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107138345323434064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107137773224493056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1339,
+          "impression_count": 146024,
+          "like_count": 3004,
+          "quote_count": 1,
+          "reply_count": 94,
+          "retweet_count": 147
+        },
+        "reply_settings": "everyone",
+        "text": "“以后主人和妈妈天天玩你怎么样？”\n关键词：3p/双女调教/粗口/羞辱/插入/足控/❗️内含1i部分\n感谢台本老师：@qipaoshuijun \n#女喘 #女s #调教 #羞辱 #粗口 #3p #足控 \n是和ele老师@pupxiiiovo 的合作！\n老师的声音非常非常好听呀ww，很萌的ele(｡･ω･｡) https://t.co/Au9MEGoMTu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107677763998032199",
+        "name": "永雏泉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1226,
+          "following_count": 806,
+          "like_count": 26382,
+          "listed_count": 2,
+          "media_count": 321,
+          "tweet_count": 9685
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-29T06:53:48.000Z",
+        "description": "录制3i/4i音声\n随缘更，谢谢喜欢",
+        "id": "1773604412713492480",
+        "is_identity_verified": false,
+        "location": "水星",
+        "most_recent_tweet_id": "2107492014665433438",
+        "name": "梨清热梨",
+        "pinned_tweet_id": "2049920736496853226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773604412713492480/1743161452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094849340166823936/dgusb_Lu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9369,
+          "following_count": 20,
+          "like_count": 682,
+          "listed_count": 22,
+          "media_count": 22,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "lili63750126198",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-15T04:06:01.000Z",
+        "description": "男喘选手，花名彩鸟（永不4i）/（川⭕️两元超市）完整和更多音频指路（下次更新在下周）可接定制/台本号：\n@bird_cai_soda",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 53,
+                "username": "bird_cai_soda"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "qipaoshui.fanbox.cc",
+                "end": 23,
+                "expanded_url": "https://qipaoshui.fanbox.cc/",
+                "start": 0,
+                "url": "https://t.co/Njq0jjd4io"
+              }
+            ]
+          }
+        },
+        "id": "1503583239130456065",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102206580309807140",
+        "name": "苏打气泡水君",
+        "pinned_tweet_id": "1838400769084788775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503583239130456065/1655801551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1646408702700974081/WcTTenCp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3979,
+          "following_count": 227,
+          "like_count": 1055,
+          "listed_count": 12,
+          "media_count": 204,
+          "tweet_count": 2502
+        },
+        "url": "https://t.co/Njq0jjd4io",
+        "username": "qipaoshuijun",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T23:29:45.000Z",
+        "description": "人 不可以离开小狗QvO\n营业：@Ele_0718\n再备用：@qiyounov7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Ele_0718"
+              },
+              {
+                "end": 40,
+                "start": 30,
+                "username": "qiyounov7"
+              }
+            ]
+          }
+        },
+        "id": "2064489800044892160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107444066367713374",
+        "name": "Ele_pupxiii",
+        "pinned_tweet_id": "2101554597022384361",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064489800044892160/1787504645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097895534656937985/Hd6EDGqG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 572,
+          "following_count": 1,
+          "like_count": 283,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 108
+        },
+        "url": "",
+        "username": "pupxiiiovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

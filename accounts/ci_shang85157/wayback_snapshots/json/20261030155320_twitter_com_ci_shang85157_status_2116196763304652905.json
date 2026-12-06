@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2116195630309912751",
+    "created_at": "2026-10-30T15:53:20.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:53:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116196763304652905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1875471329375440896",
+          "start": 0,
+          "username": "tbh2318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116196763304652905",
+    "in_reply_to_user_id": "1875471329375440896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116195630309912751",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tbh2318 抽抽抽"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2116195572940144640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV48qVhaAAAmMNP.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3888,
+        "media_key": "3_2116195594897342465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV48rnUaQAEurAe.jpg",
+        "width": 3356
+      },
+      {
+        "height": 1027,
+        "media_key": "3_2116195611179679744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV48sj-bAAAwLlk.jpg",
+        "width": 1465
+      },
+      {
+        "height": 575,
+        "media_key": "3_2116195620579147779",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV48tG_bgAMrNMI.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2116195630309912751",
+        "created_at": "2026-10-30T15:53:20.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116196763304652905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1875471329375440896",
+              "start": 0,
+              "username": "tbh2318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116196763304652905",
+        "in_reply_to_user_id": "1875471329375440896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116195630309912751",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tbh2318 抽抽抽"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116195572940144640",
+            "3_2116195594897342465",
+            "3_2116195611179679744",
+            "3_2116195620579147779"
+          ]
+        },
+        "author_id": "1875471329375440896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116195630309912751",
+        "created_at": "2026-10-30T15:48:49.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:48:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116195630309912751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4tGvB5DACi",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2116195630309912751/photo/1",
+              "media_key": "3_2116195572940144640",
+              "start": 109,
+              "url": "https://t.co/4tGvB5DACi"
+            },
+            {
+              "display_url": "pic.x.com/4tGvB5DACi",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2116195630309912751/photo/1",
+              "media_key": "3_2116195594897342465",
+              "start": 109,
+              "url": "https://t.co/4tGvB5DACi"
+            },
+            {
+              "display_url": "pic.x.com/4tGvB5DACi",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2116195630309912751/photo/1",
+              "media_key": "3_2116195611179679744",
+              "start": 109,
+              "url": "https://t.co/4tGvB5DACi"
+            },
+            {
+              "display_url": "pic.x.com/4tGvB5DACi",
+              "end": 132,
+              "expanded_url": "https://x.com/tbh2318/status/2116195630309912751/photo/1",
+              "media_key": "3_2116195620579147779",
+              "start": 109,
+              "url": "https://t.co/4tGvB5DACi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116195630309912751",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116195572940144640"
+          },
+          {
+            "media_key": "3_2116195594897342465"
+          },
+          {
+            "media_key": "3_2116195611179679744"
+          },
+          {
+            "media_key": "3_2116195620579147779"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "转发评论点赞参加抽奖，抽三个，一等奖诺坤复两盒，二等奖诺坤复一盒，三等奖爱斯妥凝胶一盒，包括上一条也算，现货（泰补，爱斯妥凝胶，诺坤复）老板这爱斯妥凝胶怎么卖？125，满500送鲨鲨吗？送，规矩立住了，路才能越走越宽 https://t.co/4tGvB5DACi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116196763304652905",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 851,
+          "like_count": 27169,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 10098
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-04T09:17:37.000Z",
+        "description": "97年大龄mtf，长居🇹🇭,tg是https://t.co/3lDzgyd6pf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 40,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 17,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/tbh2318",
+                "end": 23,
+                "expanded_url": "http://t.me/tbh2318",
+                "start": 0,
+                "url": "https://t.co/3lDzgyd6pf"
+              }
+            ]
+          }
+        },
+        "id": "1875471329375440896",
+        "is_identity_verified": false,
+        "location": "Bangkok",
+        "most_recent_tweet_id": "2116195630309912751",
+        "name": "乇乇 momo 糖商 🏳️‍⚧️🍥 泰补 诺坤复 艾斯妥凝胶",
+        "pinned_tweet_id": "2015750739793224183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875471329375440896/1759341416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973446999782596613/lAS5HqCx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 1185,
+          "like_count": 162,
+          "listed_count": 4,
+          "media_count": 22,
+          "tweet_count": 65
+        },
+        "url": "https://t.co/3lDzgyd6pf",
+        "username": "tbh2318",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

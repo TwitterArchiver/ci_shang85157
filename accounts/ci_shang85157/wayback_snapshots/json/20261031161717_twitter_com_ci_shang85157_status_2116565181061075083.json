@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2116543648930332844",
+    "created_at": "2026-10-31T16:17:17.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:17:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116565181061075083"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2108063596832026624",
+          "start": 0,
+          "username": "shihuainiao_145"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116565181061075083",
+    "in_reply_to_user_id": "2108063596832026624",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116543648930332844",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shihuainiao_145 我也是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2116543648930332844",
+        "created_at": "2026-10-31T16:17:17.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116565181061075083"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2108063596832026624",
+              "start": 0,
+              "username": "shihuainiao_145"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116565181061075083",
+        "in_reply_to_user_id": "2108063596832026624",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116543648930332844",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shihuainiao_145 我也是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108063596832026624",
+        "conversation_id": "2116543648930332844",
+        "created_at": "2026-10-31T14:51:44.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116543648930332844"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116543648930332844",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "az……我特别喜欢az的说，她的推文非常唯美，祝愿你幸福"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116565181061075083",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 855,
+          "like_count": 27258,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 10120
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T05:17:53.000Z",
+        "description": "大号回不来就去上吊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/L5ae8F21DQ"
+              }
+            ]
+          }
+        },
+        "id": "2108063596832026624",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2116543648930332844",
+        "name": "蓝桉2.0（寻回互关",
+        "pinned_tweet_id": "2116120642907164732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108063596832026624/1793348710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116539572608000000/FHfA4DNK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 191,
+          "like_count": 226,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 126
+        },
+        "url": "https://t.co/L5ae8F21DQ",
+        "username": "shihuainiao_145",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

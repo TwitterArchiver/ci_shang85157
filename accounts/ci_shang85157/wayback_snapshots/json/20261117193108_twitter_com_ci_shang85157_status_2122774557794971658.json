@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2122481196718346505",
+    "created_at": "2026-11-17T19:31:08.000Z",
+    "display_text_range": [
+      18,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:31:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122774557794971658"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1989783807122354176",
+          "start": 0,
+          "username": "q8ofin"
+        },
+        {
+          "end": 17,
+          "id": "2047425753227333632",
+          "start": 8,
+          "username": "YuganQwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122774557794971658",
+    "in_reply_to_user_id": "1989783807122354176",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122481196718346505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@q8ofin @YuganQwQ 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2122481196718346505",
+        "created_at": "2026-11-17T19:31:08.000Z",
+        "display_text_range": [
+          18,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:31:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122774557794971658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1989783807122354176",
+              "start": 0,
+              "username": "q8ofin"
+            },
+            {
+              "end": 17,
+              "id": "2047425753227333632",
+              "start": 8,
+              "username": "YuganQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122774557794971658",
+        "in_reply_to_user_id": "1989783807122354176",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122481196718346505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@q8ofin @YuganQwQ 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1989783807122354176",
+        "conversation_id": "2122481196718346505",
+        "created_at": "2026-11-17T00:05:25.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122481196718346505"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122481196718346505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 9351,
+          "like_count": 205,
+          "quote_count": 0,
+          "reply_count": 167,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "小兔子终于到666fo了  \n谢谢大家的喜欢\n转赞评➕关注参与(≧∇≦)\n\n一等：52r\n二等：18.8r✖️3\n三等： 5.2r✖️5\n11月19日00:00开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122774572298883248",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 891,
+          "like_count": 27266,
+          "listed_count": 2,
+          "media_count": 324,
+          "tweet_count": 10226
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T19:53:33.000Z",
+        "description": "这里是一只傲娇小兔\n私信都会回 欢迎同好互fo（漏了请私信\n不定时在线 超低精力 作息混乱\n\n18/ 打瓦/舞萌/金铲铲/餐劵/藥/不月抛不聊骚",
+        "id": "1989783807122354176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122661309095575908",
+        "name": "小兔",
+        "pinned_tweet_id": "2119086708335722813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989783807122354176/1784878990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081067376716726272/2CsvpxYb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 807,
+          "following_count": 190,
+          "like_count": 1260,
+          "listed_count": 1,
+          "media_count": 34,
+          "tweet_count": 765
+        },
+        "url": "",
+        "username": "q8ofin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:23:13.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuganqwq",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuganqwq",
+                "start": 0,
+                "url": "https://t.co/19gBB152pa"
+              }
+            ]
+          }
+        },
+        "id": "2047425753227333632",
+        "is_identity_verified": false,
+        "location": "距离你4.5km",
+        "most_recent_tweet_id": "2122688019941487045",
+        "name": "为何人生如此悲惨2.0",
+        "pinned_tweet_id": "2105458187768131727",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047425753227333632/1786741767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109788942400892928/zH3CWPi0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 894,
+          "following_count": 704,
+          "like_count": 9012,
+          "listed_count": 1,
+          "media_count": 96,
+          "tweet_count": 2308
+        },
+        "url": "https://t.co/19gBB152pa",
+        "username": "YuganQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

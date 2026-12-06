@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2113176937699094659",
+    "created_at": "2026-10-22T07:53:37.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:53:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113176937699094659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1826281483675299840",
+          "start": 3,
+          "username": "ci_shang85157"
+        },
+        {
+          "end": 34,
+          "id": "1818255225054240768",
+          "start": 19,
+          "username": "zhao_flowers13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113176937699094659",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "1865502170612658276",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ci_shang85157: @zhao_flowers13 为什么会这样，我一直有个疑问，你们都是磕什么药,嗑药有什么好处，为什么要嗑药"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2113176937699094659",
+        "created_at": "2026-10-22T07:53:37.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:53:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113176937699094659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1826281483675299840",
+              "start": 3,
+              "username": "ci_shang85157"
+            },
+            {
+              "end": 34,
+              "id": "1818255225054240768",
+              "start": 19,
+              "username": "zhao_flowers13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113176937699094659",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1865502170612658276",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ci_shang85157: @zhao_flowers13 为什么会这样，我一直有个疑问，你们都是磕什么药,嗑药有什么好处，为什么要嗑药"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "1865246986586460505",
+        "created_at": "2024-12-07T21:02:31.000Z",
+        "display_text_range": [
+          16,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2024-12-07T22:02:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1865502170612658276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1818255225054240768",
+              "start": 0,
+              "username": "zhao_flowers13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1865502170612658276",
+        "in_reply_to_user_id": "1818255225054240768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 114,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1865246986586460505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhao_flowers13 为什么会这样，我一直有个疑问，你们都是磕什么药,嗑药有什么好处，为什么要嗑药"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113176937699094659",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1275,
+          "following_count": 809,
+          "like_count": 26864,
+          "listed_count": 2,
+          "media_count": 325,
+          "tweet_count": 9932
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-30T12:01:07.000Z",
+        "description": "前世@glassflowers13 喜欢电子二次元地下音乐｜17岁自卑猫｜ENFP｜双相情感障碍｜间断割手｜喜欢友善的人｜ 流体性别ftm｜女男宝互fo｜小众艺术家｜政治中立🏳️计划旅游国家：🇯🇵🇮🇱🇰🇵🇬🇧🇷🇺🇹🇷🇳🇴粉丝假😞社交困难症📷复古摄影｜喜欢刺身生食",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 2,
+                "username": "glassflowers13"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+xyTz-Pg4-hA5M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+xyTz-Pg4-hA5MTY1",
+                "start": 0,
+                "url": "https://t.co/gjSYyZxKZ8"
+              }
+            ]
+          }
+        },
+        "id": "1818255225054240768",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2112823375668379767",
+        "name": "༺ 坂下るり花༻ இωஇ （私互fo ）🇨🇳🇺🇸🇯🇵",
+        "pinned_tweet_id": "1818511069968843266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1818255225054240768/1722605626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849827187488325632/0n3UlgDi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2629,
+          "following_count": 2005,
+          "like_count": 9446,
+          "listed_count": 7,
+          "media_count": 937,
+          "tweet_count": 4874
+        },
+        "url": "https://t.co/gjSYyZxKZ8",
+        "username": "zhao_flowers13",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

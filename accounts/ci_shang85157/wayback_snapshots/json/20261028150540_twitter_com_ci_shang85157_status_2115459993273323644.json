@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1826281483675299840",
+    "conversation_id": "2115402386315628726",
+    "created_at": "2026-10-28T15:05:40.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T16:05:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115459993273323644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1939212586639335425",
+          "start": 0,
+          "username": "rnlshui110082"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115459993273323644",
+    "in_reply_to_user_id": "1939212586639335425",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115402386315628726",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rnlshui110082 那嗑药呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1826281483675299840",
+        "conversation_id": "2115402386315628726",
+        "created_at": "2026-10-28T15:05:40.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T16:05:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115459993273323644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1939212586639335425",
+              "start": 0,
+              "username": "rnlshui110082"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115459993273323644",
+        "in_reply_to_user_id": "1939212586639335425",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115402386315628726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rnlshui110082 那嗑药呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939212586639335425",
+        "conversation_id": "2115402386315628726",
+        "created_at": "2026-10-28T11:16:45.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T12:16:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115402386315628726"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115402386315628726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 897,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "抑郁症生存指南（一）\n\n千万千万不要碰：酒精、咖啡等干扰情绪的成瘾品！\n\n即使喝下去会好受一点，也千万不要碰！\n\n它会打破你的精神平衡，迅速把你拖向崩溃的深渊！\n\n今天喝了一点酒，虽然喝酒时感觉很舒服，但是几个小时过后，我的精神状态出现恶化。\n\n抱歉了大家，可预见未来几天我都状态都可能不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-21T15:33:40.000Z",
+        "description": "好像丢失了一段时间线 算了 我们从新开始吧 https://t.co/ILEWFdOiJs。 ngl匿名问答。  嗯我是男生 不要认错了。妈妈@YuganQwQ 欢迎大家找我玩。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "YuganQwQ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B3%8950122",
+                "end": 45,
+                "expanded_url": "https://ngl.link/%E6%B3%8950122",
+                "start": 22,
+                "url": "https://t.co/ILEWFdOiJs"
+              }
+            ]
+          }
+        },
+        "id": "1826281483675299840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115459993273323644",
+        "name": "永雏泉",
+        "pinned_tweet_id": "2101581186699014241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1826281483675299840/1739601675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978274114138996736/r_khhgIT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 842,
+          "like_count": 27105,
+          "listed_count": 2,
+          "media_count": 322,
+          "tweet_count": 10033
+        },
+        "url": "",
+        "username": "ci_shang85157",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T06:41:44.000Z",
+        "description": "经济学⎮元认知⎮AI研学者⎮日常思考⎮历史爱好者\n寻找自我ing\n小男娘。努力好好生活。努力抑郁康复。\n分享碎碎念和小感悟\n尝试理解AI大人神谕",
+        "id": "1939212586639335425",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115459655082430541",
+        "name": "大鲤鱼",
+        "pinned_tweet_id": "2109293826602873344",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099108289799995392/f6-kqL2A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1958,
+          "following_count": 1986,
+          "like_count": 5570,
+          "listed_count": 0,
+          "media_count": 141,
+          "tweet_count": 2577
+        },
+        "url": "",
+        "username": "rnlshui110082",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
